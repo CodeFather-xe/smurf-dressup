@@ -1,0 +1,27 @@
+# Runtime-generated souvenirs may contain personal photos or names.
+exports/*
+!exports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node and coverage tools (only needed by contributors)
+node_modules/
+coverage/
+.nyc_output/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~

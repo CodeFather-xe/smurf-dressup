@@ -1,0 +1,31 @@
+name: اقتراح تحسين
+description: اقترح ميزة أو تحسينًا لتجربة الاستخدام
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ما المشكلة أو الحاجة؟
+      description: صف الحالة التي تريد تحسينها قبل وصف الحل.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: الحل المقترح
+      description: كيف تتوقع أن تعمل الميزة؟
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: بدائل فكرت فيها
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: التوافق
+      options:
+        - label: يمكن للميزة أن تحافظ على عمل الوضع المحلي دون إنترنت.
+        - label: أستطيع المساعدة في تنفيذها أو اختبارها.
