@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#6746E8"><meta name="description" content="صمّم سنفورك الخاص واحتفظ بذكرى من أول أيام الجامعة مع Kernel Crew.">
+  <title>خزانة السنافر · Kernel Crew</title><link rel="icon" href="assets/branding/kernel-crew-logo.png" type="image/png">
+  <link rel="preload" href="assets/fonts/tajawal-bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/vendor/qrcode.min.js" defer></script><script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="خزانة السنافر — الصفحة الرئيسية"><span class="mini-cap" aria-hidden="true">✦</span><span>خزانة السنافر<small>حكايتك الجامعية تبدأ هون</small></span></a>
+    <div class="event-pill"><span data-icon="sparkles"></span><span id="event-title">فعالية الترحيب بطلاب السنة الأولى</span></div>
+    <div class="brand" dir="ltr"><img src="assets/branding/kernel-crew-logo.png" alt="شعار Kernel Crew" width="40" height="40"><span>KERNEL CREW<small>رفاقك بالمغامرة الجامعية</small></span></div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title"><div class="intro-text"><span class="eyebrow">أهلاً فيك بمغامرتنا الجديدة</span><h1 id="page-title">سنفور… <span>على ذوقك!</span><svg viewBox="0 0 60 66" aria-hidden="true"><path d="M25 1v17M4 20l12 8M50 14l-13 13M40 43l16 6"/></svg></h1><p>اختَر، جرّب، وخلّي أول ذكرى جامعية تشبهك.</p></div><div class="souvenir-note"><span data-icon="camera"></span><span>إطلالة صغيرة، ذكرى كبيرة<small>صمّم شخصيتك وخذ صورتك معك</small></span><svg class="note-doodle" viewBox="0 0 90 60" aria-hidden="true"><path d="M4 8Q70-5 67 28Q66 47 41 37Q23 27 46 20Q73 10 84 48M74 43l10 7 3-13"/></svg></div></section>
+    <div class="game-layout">
+      <section class="stage-section" aria-label="معاينة الشخصية">
+        <div class="wardrobe">
+          <div class="wardrobe-header"><span class="wood-star">✧</span><h2>غرفة القياس</h2><span class="wood-star">✧</span></div>
+          <div class="stage-interior"><div class="hanging-rail" aria-hidden="true"></div><div class="stage-sun" aria-hidden="true"></div><span class="stage-label" id="character-label">سنفورك، بطريقتك</span><div class="stage-floor" aria-hidden="true"></div><canvas id="character-canvas" width="1080" height="1350" role="img" aria-label="معاينة سنفورك المخصص"></canvas><div class="stage-loading" id="stage-loading"><span class="spinner"></span>عم نجهّز الخزانة…</div><div class="plant plant-left" aria-hidden="true"><i></i><i></i><i></i></div><div class="mushroom" aria-hidden="true"><i></i></div></div>
+          <div class="wood-base"><span></span><span></span></div>
+        </div>
+        <div class="quick-actions"><button type="button" id="randomize" class="secondary"><span data-icon="shuffle"></span>عشوائي</button><button type="button" id="reset" class="text-button"><span data-icon="reset"></span>سنفور جديد</button></div>
+        <p class="stage-tip"><span data-icon="magic"></span>جرّب أكثر من إطلالة… ما في اختيار غلط!</p>
+      </section>
+      <section class="customization" aria-labelledby="wardrobe-title">
+        <div class="panel-heading"><div><span class="eyebrow">خزانة مليانة احتمالات</span><h2 id="wardrobe-title">شو رح تلبس اليوم؟</h2></div><span class="stitched-badge"><span data-icon="shirt"></span>ستايلك الخاص</span></div>
+        <div class="tabs" id="category-tabs" role="tablist" aria-label="فئات التخصيص"></div>
+        <div class="options-section" id="options-panel" role="tabpanel" tabindex="0" aria-label="خيارات الكنزات"><div class="options-header"><h3 id="category-heading">اختَر كنزتك</h3><span class="selection-counter" id="selection-counter">٦ خيارات</span></div><p class="category-hint" id="category-hint">من أول محاضرة… خلّي إطلالتك مميزة</p><div class="eye-swatches" id="eye-swatches" aria-label="لون العيون" hidden></div><div id="hair-color-options" class="hair-color-options" hidden><span id="hair-color-label">لون شعر السنفورة</span><div id="hair-swatches" class="hair-swatches" role="group" aria-labelledby="hair-color-label"></div></div><div id="accessory-selection" class="accessory-selection" aria-label="الإكسسوارات المحددة" hidden></div><div class="item-grid" id="item-grid"></div></div>
+        <div class="finish-panel"><label for="student-name">لمسة أخيرة <span>— اسمك على الصورة (اختياري)</span></label><div class="name-field"><span data-icon="pencil"></span><input id="student-name" type="text" maxlength="24" placeholder="شو منناديك؟" autocomplete="off" spellcheck="false" aria-describedby="name-hint"><span class="name-star">✧</span></div><span id="name-hint" class="sr-only">يمكنك ترك الاسم فارغاً.</span><button id="export" class="primary" type="button" disabled><span data-icon="qr"></span><span>جاهز! اعرض الـ QR</span><span class="button-sparkle">✦</span></button><p class="download-note"><span data-icon="phone"></span>امسح الكود… وخذ سنفورك معك</p></div>
+      </section>
+    </div>
+    <footer class="page-footer"><span>صُنعت بحبّ، لبداياتكم الحلوة <span class="heart">♡</span></span><span>اختَر إطلالتك <i>·</i> ابتسم <i>·</i> احتفظ بالذكرى</span><button id="fullscreen" class="fullscreen" type="button"><span data-icon="expand"></span><span>ملء الشاشة</span></button></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="export-dialog" aria-labelledby="export-title" aria-describedby="scan-instruction"><button class="modal-close" id="close-modal" type="button" aria-label="إغلاق"><span data-icon="close"></span></button><div class="modal-header"><span class="eyebrow">يا أهلاً بهالإطلالة!</span><h2 id="export-title">صارت الذكرى جاهزة <span>✦</span></h2><p id="scan-instruction">امسح الكود بكاميرا هاتفك لتحميل صورتك</p></div><div class="export-content"><div class="souvenir-preview"><img id="export-preview" alt="صورتك التذكارية مع إطار Kernel Crew"><span>من أول الحكاية ♡</span></div><div class="qr-side"><div id="qr-container" class="qr-container"><span class="spinner"></span></div><p id="upload-status" role="status" aria-live="polite">عم نجهّز رابط صورتك…</p><p id="network-note" class="network-note">هاتفك واللابتوب لازم يكونوا على نفس شبكة Wi-Fi.</p><a id="download-link" class="result-link" target="_blank" rel="noopener" hidden>فتح رابط الصورة</a><details class="phone-settings" id="phone-settings"><summary>الرابط ما عم يفتح؟ اضبط اتصال الهاتف</summary>
+<p>اختر عنوان شبكة Wi-Fi المشتركة. جرّب رابط فحص الاتصال على الهاتف قبل مسح الرمز الجديد.</p>
+<label for="phone-network">عناوين اللابتوب المكتشفة</label><select id="phone-network"><option value="">اختيار تلقائي</option></select>
+<label for="phone-origin">أو أدخل عنوان اللابتوب يدوياً مع المنفذ</label><input id="phone-origin" type="url" inputmode="url" dir="ltr" placeholder="http://192.168.1.20:8000" autocomplete="off" spellcheck="false">
+<button id="apply-phone-origin" class="secondary" type="button">تحديث الرمز</button><p id="phone-setting-status" role="status" aria-live="polite"></p>
+<a id="phone-test-link" target="_blank" rel="noopener" hidden>رابط فحص الاتصال — افتحه على الهاتف</a>
+<p>إذا لم يفتح رابط الفحص: اسمح لـPython على الشبكة الخاصة في جدار الحماية، أوقف الـVPN مؤقتاً، وجرّب Hotspot إذا كانت الشبكة تعزل الأجهزة. أبقِ السيرفر شغالاً.</p></details><button id="retry-upload" class="text-button" type="button" hidden>إعادة المحاولة</button><a id="direct-download" class="secondary download-button" download="Kernel-Crew-Smurf.jpg"><span data-icon="download"></span>تحميل مباشر</a></div></div><button id="next-student" class="primary" type="button"><span data-icon="sparkles"></span>تم — سنفور جديد</button><p class="modal-footnote">خلّي هالذكرى بداية لحكاية حلوة.</p></dialog>
+  <noscript><div class="noscript">يرجى تفعيل JavaScript لتشغيل لعبة خزانة السنافر.</div></noscript>
+</body>
+</html>

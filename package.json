@@ -1,0 +1,1 @@
+{"name":"kernel-smurf-wardrobe","version":"3.6.0","private":true,"type":"module","scripts":{"dev":"python3 server.py --port 3000"}}

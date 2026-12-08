@@ -1,0 +1,48 @@
+name: الإبلاغ عن خطأ
+description: أخبرنا عن مشكلة قابلة للتكرار في المشروع
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: شكراً لمساعدتنا في تحسين المشروع. لا ترفق صوراً شخصية ناتجة من الفعالية.
+  - type: textarea
+    id: description
+    attributes:
+      label: وصف المشكلة
+      description: ماذا حدث، وماذا كنت تتوقع أن يحدث؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة المشكلة
+      placeholder: |
+        1. شغّل المشروع...
+        2. اختر...
+        3. اضغط...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: النظام والمتصفح
+      placeholder: Windows 11، Edge أو Fedora، Firefox
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: السجل أو لقطة الشاشة
+      description: احذف الأسماء والعناوين الخاصة ومفاتيح API قبل الإرفاق.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تحقق مسبق
+      options:
+        - label: بحثت عن Issue مشابهة ولم أجدها.
+          required: true
+        - label: أزلت البيانات والصور الشخصية من المرفقات.
+          required: true
