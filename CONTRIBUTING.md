@@ -49,7 +49,7 @@ node --test tests/*.test.mjs
 
 ## إضافة رسوم أو ملابس
 
-اقرأ [ASSETS_GUIDE.md](ASSETS_GUIDE.md) قبل تعديل الأصول. اذكر في Pull Request مصدر كل أصل وترخيصه، ولا ترفع محتوى لا تملك حق توزيعه.
+اقرأ [ASSETS_GUIDE.md](ASSETS_GUIDE.md) و[ASSETS_LICENSE.md](ASSETS_LICENSE.md) قبل تعديل الأصول. اذكر في Pull Request مصدر كل أصل وترخيصه، ولا ترفع محتوى لا تملك حق توزيعه.
 
 ملفات الصور الناتجة داخل `exports/` خاصة بجلسات التشغيل ومُستبعدة من Git. لا تضفها يدويًا إلى commit.
 
