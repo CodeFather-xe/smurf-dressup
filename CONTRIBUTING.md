@@ -13,7 +13,7 @@
 لا توجد عملية بناء أو تبعيات Python خارجية. تحتاج إلى Python 3.9+ ومتصفح حديث:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smurf-dressup.git
+git clone https://github.com/CodeFather-xe/smurf-dressup.git
 cd smurf-dressup
 python3 server.py
 ```

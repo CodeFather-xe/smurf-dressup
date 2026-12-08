@@ -8,7 +8,7 @@
 - [ ] راجع `THIRD_PARTY_NOTICES.md` والتراخيص داخل `assets/`.
 - [ ] تأكد أن `exports/` غير مضاف إلى Git؛ قد يحتوي صورًا أو أسماء من الفعالية.
 - [ ] ابحث عن مفاتيح API وكلمات المرور والروابط الخاصة قبل commit.
-- [ ] استبدل `YOUR_USERNAME` في أمثلة README وCONTRIBUTING باسم حساب GitHub.
+- [x] استُبدل اسم المستخدم في أمثلة README وCONTRIBUTING باسم حساب GitHub.
 - [ ] شغّل اختبارات Python وJavaScript.
 - [ ] اختبر إنشاء صورة وفتحها من هاتف حقيقي على الشبكة نفسها.
 
@@ -41,7 +41,7 @@ git init
 git add .
 git commit -m "Initial open-source release"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/smurf-dressup.git
+git remote add origin https://github.com/CodeFather-xe/smurf-dressup.git
 git push -u origin main
 ```
 

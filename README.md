@@ -10,6 +10,8 @@
 
 **🎨 اختر الشخصية　←　🪄 نسّق الإطلالة　←　📸 أنشئ الصورة　←　📱 امسح QR**
 
+[![Tests](https://github.com/CodeFather-xe/smurf-dressup/actions/workflows/tests.yml/badge.svg)](https://github.com/CodeFather-xe/smurf-dressup/actions/workflows/tests.yml)
+
 [ابدأ التشغيل](#-شغّلها-الآن) · [شاهد المزايا](#-ماذا-تقدم-الخزانة) · [اربط الهاتف](#-من-الشاشة-إلى-الهاتف) · [ساهم في المشروع](#-المساهمة)
 
 </div>
@@ -194,11 +196,11 @@ git init
 git add .
 git commit -m "Initial open-source release"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/smurf-dressup.git
+git remote add origin https://github.com/CodeFather-xe/smurf-dressup.git
 git push -u origin main
 ```
 
-استبدل `YOUR_USERNAME` باسم حسابك، ثم اتبع [قائمة تجهيز المستودع المفتوح](docs/OPEN_SOURCE_CHECKLIST.md) قبل جعل المستودع عامًا.
+ثم اتبع [قائمة تجهيز المستودع المفتوح](docs/OPEN_SOURCE_CHECKLIST.md) قبل جعل المستودع عامًا.
 
 ملف `.gitignore` يستبعد صور `exports/` والملفات المؤقتة تلقائيًا.
 
